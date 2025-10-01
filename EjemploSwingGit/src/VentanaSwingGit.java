@@ -1,4 +1,6 @@
 import javax.swing.JFrame;
+import javax.swing.JMenu;
+import javax.swing.JMenuBar;
 
 public class VentanaSwingGit extends JFrame {
 
@@ -7,14 +9,23 @@ public class VentanaSwingGit extends JFrame {
 	
 	public VentanaSwingGit() {
 		setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
-		setTitle("Ventana");
-		setSize(320,240);
+		setTitle("Ejemplo Swing + Git");
+		setSize(640,480);
+		setLocationRelativeTo(null);
+		
+		JMenuBar barraMenu = new JMenuBar();
+		setJMenuBar(barraMenu);
+		
+		JMenu menuFichero = new JMenu("Fichero");
+		barraMenu.add(menuFichero);
+		 
+		setVisible(true);
 		
 	}
 	
 	
 	public static void main(String[] args) {
-		// TODO Auto-generated method stub
+		new VentanaSwingGit();
 
 	}
 
