@@ -1,6 +1,7 @@
 import javax.swing.JFrame;
 import javax.swing.JMenu;
 import javax.swing.JMenuBar;
+import javax.swing.JMenuItem;
 
 public class VentanaSwingGit extends JFrame {
 
@@ -18,7 +19,15 @@ public class VentanaSwingGit extends JFrame {
 		
 		JMenu menuFichero = new JMenu("Fichero");
 		barraMenu.add(menuFichero);
+		
+		JMenuItem itemMostrar = new JMenuItem("Mostrar");
+		menuFichero.add(itemMostrar);
 		 
+		JMenuItem itemLimpiar = new JMenuItem("Limpiar");
+		menuFichero.add(itemLimpiar);
+		
+		JMenuItem itemSalir = new JMenuItem("Salir");
+		menuFichero.add(itemSalir);
 		setVisible(true);
 		
 	}
